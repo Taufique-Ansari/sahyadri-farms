@@ -36,20 +36,6 @@ export function Navbar() {
     );
   }, []);
 
-  // Smooth scroll to section for hash links
-  const handleNavClick = useCallback(
-    (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-      if (href.startsWith("#")) {
-        e.preventDefault();
-        const el = document.querySelector(href);
-        if (el) {
-          el.scrollIntoView({ behavior: "smooth", block: "start" });
-        }
-      }
-    },
-    []
-  );
-
   // Open / Close mobile menu with GSAP
   const openMenu = useCallback(() => {
     setMobileOpen(true);
@@ -152,7 +138,6 @@ export function Navbar() {
             <a
               key={link.label}
               href={link.href}
-              onClick={(e) => handleNavClick(e, link.href)}
               className={`
                 text-[13px] font-medium px-4 py-2 rounded-full transition-all duration-200 cursor-pointer
                 ${
@@ -249,8 +234,7 @@ export function Navbar() {
                   key={link.label}
                   href={link.href}
                   className="mobile-menu-item group flex items-center justify-between py-4 border-b border-white/8"
-                  onClick={(e) => {
-                    handleNavClick(e, link.href);
+                  onClick={() => {
                     closeMenu();
                   }}
                   style={{ opacity: 0 }}

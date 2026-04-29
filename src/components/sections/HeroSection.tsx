@@ -170,8 +170,7 @@ export function HeroSection() {
               className="text-white/65 text-sm md:text-base font-light max-w-md mb-8 leading-relaxed"
               style={{ opacity: 0 }}
             >
-              Empowering farmers with sustainable solutions, modern technology
-              and data-driven insights.
+              Sahyadri Frams is a Farmer-owned company committed to delivery premium quality fruits from Maharastra to global markets.
             </p>
 
             {/* CTA buttons row */}
