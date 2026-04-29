@@ -124,7 +124,8 @@ export function Navbar() {
         className={`
           fixed top-1 left-0 right-0 z-50
           flex items-center justify-center
-          px-5 md:px-10 transition-all duration-500
+          px-3 md:px-10 transition-all duration-500
+          max-w-[100vw] overflow-hidden
           ${scrolled ? "" : "bg-transparent h-[80px]"}
         `}
         style={{ opacity: 0 }}
